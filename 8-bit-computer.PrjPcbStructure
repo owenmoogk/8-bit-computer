@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=ALU.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=ALU.SchDoc|Designator=A_REGISTER|SchDesignator=A_REGISTER|FileName=RegisterWithLED.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=RegisterWithLED.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ALU.SchDoc|Designator=B_REGISTER|SchDesignator=B_REGISTER|FileName=RegisterWithLED.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=RegisterWithLED.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=NoMainPathDocument|SourceDocument=ALU.SchDoc|FileName=MAR.SchDoc|SheetNumber=3
