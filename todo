@@ -1,0 +1,5 @@
+add writing to the program counter (for jump instructions)
+
+add potentiometer, series res, and cap to clock for varied control
+
+add clocking with a button (debouncing important)
