@@ -5,3 +5,16 @@ add potentiometer, series res, and cap to clock for varied control
 add clocking with a button (debouncing important)
 
 add decoupling caps
+
+probably need to include the instruction address register, for jump operations and such... maybe not though?
+https://grok.com/chat/b8c26e48-fad3-4278-bc3b-bf2e81e665f5
+
+add an end-of-instruction cmd to the control word, that will reset the u_step_counter -> the problem with this is that if done on the rising edge, we're splitting cycles, and if on the falling edge there's the chance we breifly increment the counter again, giving some weird control outputs (that may no longer tell us to reset).
+
+also, the ram probably doesn't need 14 address bits input in the control unit, it is ok with 5 for instruction and 3-4 for the microstep.
+
+add flag register for conditional jumps
+
+double check datasheet for counter: goes from 0-9 or 15...? does this mean I can't set it to 14?
+
+check everything can work with 3.3v
