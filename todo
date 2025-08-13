@@ -1,5 +1,3 @@
-add writing to the program counter (for jump instructions)
-
 add potentiometer, series res, and cap to clock for varied control
 
 add clocking with a button (debouncing important)
@@ -15,6 +13,6 @@ also, the ram probably doesn't need 14 address bits input in the control unit, i
 
 add flag register for conditional jumps
 
-double check datasheet for counter: goes from 0-9 or 15...? does this mean I can't set it to 14?
+check everything can work with 5v0
 
-check everything can work with 3.3v
+ram write timing needs to be considered
