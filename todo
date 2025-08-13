@@ -16,3 +16,5 @@ add flag register for conditional jumps
 check everything can work with 5v0
 
 ram write timing needs to be considered
+
+add different colored leds
