@@ -356,7 +356,19 @@ GenerateClassCluster=0
 DocumentUniqueId=INUXGZHU
 
 [GeneratedDocument1]
+DocumentPath=Project Outputs for 8-bit-computer\GerberX2\8-bit-computer.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument2]
+DocumentPath=Project Outputs for 8-bit-computer\GerberX2\8-bit-computer.REP
+DItemRevisionGUID=
+
+[GeneratedDocument3]
 DocumentPath=Project Outputs for 8-bit-computer\BOM\Bill of Materials-8-bit-computer.xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Project Outputs for 8-bit-computer\Pick Place\Pick Place for 8-bit-computer.txt
 DItemRevisionGUID=
 
 [Configuration1]
