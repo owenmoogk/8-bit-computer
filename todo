@@ -18,3 +18,12 @@ check everything can work with 5v0
 ram write timing needs to be considered
 
 add different colored leds
+
+add a reset signal to pull everything into a known state, and then when this is high we can probably program it with an arduino
+
+
+There might be a propagation delay issue, and also the eeprom could randomly set control lines while it's changing:
+https://gemini.google.com/app/e1797ac646be0109
+
+
+once we're sure we want to rip 5v and all the memory can support it, shoudl maybe switch from sn74hc to sn74ls as it has internal resistors and will handle bus contention better probably
